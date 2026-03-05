@@ -108,6 +108,8 @@ from lerobot.robots import (  # noqa: F401
     earthrover_mini_plus,
     hope_jr,
     koch_follower,
+    lerobot_humanoid,
+    lerobot_humanoid_sim,
     make_robot_from_config,
     omx_follower,
     openarm_follower,
