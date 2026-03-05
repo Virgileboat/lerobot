@@ -68,6 +68,18 @@ def make_robot_from_config(config: RobotConfig) -> Robot:
         from .bi_openarm_follower import BiOpenArmFollower
 
         return BiOpenArmFollower(config)
+    elif config.type == "lerobot_humanoid":
+        from .lerobot_humanoid import LeRobotHumanoid
+
+        return LeRobotHumanoid(config)
+    elif config.type == "lerobot_humanoid_sim":
+        from .lerobot_humanoid_sim import LeRobotHumanoidSim
+
+        return LeRobotHumanoidSim(config)
+    elif config.type == "lerobot_humanoid_mjwarp":
+        from .lerobot_humanoid_mjwarp import LeRobotHumanoidMJWarp
+
+        return LeRobotHumanoidMJWarp(config)
     elif config.type == "mock_robot":
         from tests.mocks.mock_robot import MockRobot
 
