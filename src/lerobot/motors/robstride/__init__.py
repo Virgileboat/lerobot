@@ -15,4 +15,5 @@
 # limitations under the License.
 
 from .robstride import RobstrideMotorsBus
+from .mock_bus import RobstrideMockBus
 from .tables import *
