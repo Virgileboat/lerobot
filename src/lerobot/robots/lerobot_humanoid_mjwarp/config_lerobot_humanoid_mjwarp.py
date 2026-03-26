@@ -16,11 +16,8 @@ class LeRobotHumanoidMJWarpConfig(RobotConfig):
     nworld: int = 128
     sim_dt: float = 0.005
     physics_substeps_per_action: int = 1
-    # "world_pd": per-world joint params (custom torque loop),
-    # "mujoco_actuator": MuJoCo native position actuator behavior.
-    control_mode: str = "world_pd"
+    # If True, loader will use '<mjcf_path stem>_fixed_base.xml'.
     fixed_base: bool = False
-    base_height_m: float = 0.77
 
     # Device used by torch/warp arrays ("cuda" or "cpu").
     device: str = "cuda"
